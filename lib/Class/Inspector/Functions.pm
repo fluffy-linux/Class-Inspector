@@ -8,7 +8,7 @@ use Class::Inspector ();
 use base qw( Exporter );
 
 # ABSTRACT: Get information about a class and its structure
-# VERSION
+our $VERSION = '1.36'; # VERSION
 
 BEGIN {
 
@@ -44,6 +44,20 @@ BEGIN {
 }
 
 1;
+
+__END__
+
+=pod
+
+=encoding UTF-8
+
+=head1 NAME
+
+Class::Inspector::Functions - Get information about a class and its structure
+
+=head1 VERSION
+
+version 1.36
 
 =head1 SYNOPSIS
 
@@ -97,5 +111,26 @@ All the functions may be imported using the C<:ALL> tag.
 =head1 SEE ALSO
 
 L<http://ali.as/>, L<Class::Handle>, L<Class::Inspector>
+
+=head1 AUTHOR
+
+Original author: Adam Kennedy E<lt>adamk@cpan.orgE<gt>
+
+Current maintainer: Graham Ollis E<lt>plicease@cpan.orgE<gt>
+
+Contributors:
+
+Tom Wyant
+
+Steffen Müller
+
+Kivanc Yazan (KYZN)
+
+=head1 COPYRIGHT AND LICENSE
+
+This software is copyright (c) 2002-2019 by Adam Kennedy.
+
+This is free software; you can redistribute it and/or modify it under
+the same terms as the Perl 5 programming language system itself.
 
 =cut
